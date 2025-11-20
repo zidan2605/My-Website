@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>zhibb.storee</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        /* Header */
+        header {
+            background-color: #ff5722;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #ff7043;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main content */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 15px;
+        }
+
+        .card-title {
+            font-size: 1.1em;
+            margin: 0 0 10px 0;
+            font-weight: bold;
+        }
+
+        .card-price {
+            color: #ff5722;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #ff5722;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>raffzhib.store</h1>
+    <p>selamat datang di website top up yang murah dan harga nya terjangkau banyak pilihan game juga dari game mobile dan pc
+       selamat berbelanja di website kami atas perhatian kalian terima kasih  </p>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#">Top Up</a>
+    <a href="#">Voucher Game</a>
+    <a href="#">Promo</a>
+    <a href="#">Akun</a>
+</nav>
+
+<main>
+    <div class="container">
+        <div class="card">
+            <img src="ssss/crossfire.jpg" alt="Item 1">
+            <div class="card-body">
+                <div class="card-title">Game crossfire</div>
+                <div class="card-price">Rp 50.000 = 320 Diamond</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/codm.jpg" alt="Item 2">
+            <div class="card-body">
+                <div class="card-title">Game CODM</div>
+                <div class="card-price">Rp 75.000= 450 Diamond</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/pb.jpg   " alt="Item 3">
+            <div class="card-body">
+                <div class="card-title"> Game Poink Blank</div>
+                <div class="card-price">Rp 100.000 = 25000 cash</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/valo.jpg" alt="Item 4">
+            <div class="card-body">
+                <div class="card-title">Game Valorant PC</div>
+                <div class="card-price">Rp 150.000</div>
+            </div>
+        </div>
+    </div>
+</main>
+<main>
+    <div class="container">
+        <div class="card">
+            <img src="ssss/dota2.jpg" alt="Item 1">
+            <div class="card-body">
+                <div class="card-title">Game Dota2</div>
+                <div class="card-price">Rp 50.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/hok.jpg" alt="Item 2">
+            <div class="card-body">
+                <div class="card-title"> Game Honor of Legends</div>
+                <div class="card-price">Rp 75.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/pubg.jpg" alt="Item 3">
+            <div class="card-body">
+                <div class="card-title">Game PUBG </div>
+                <div class="card-price">Rp 100.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="ssss/ml.jpg.jpeg" alt="Item 4">
+            <div class="card-body">
+                <div class="card-title">Diamond Mobile <legend></legend></div>
+                <div class="card-price">500 Diamond 
+                    $ 2000
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Untuk Penerbit -->
+        <div class="footer-section">
+            <h3>Untuk Penerbit</h3>
+            <p>Daftarkan judul Anda di zhibstore</p>
+            <p>Pelajari lebih lanjut tentang kami</p>
+        </div>
+
+        <!-- Bantuan -->
+        <div class="footer-section">
+            <h3>Butuh Bantuan?</h3>
+            <a href="#" class="help-btn">💬 Hubungi Kami</a>
+        </div>
+
+        <!-- Area -->
+        <div class="footer-section">
+            <h3>Area</h3>
+            <div class="area-select">
+                <img src="https://flagcdn.com/w20/id.png" alt="ID">
+                <span>Indonesia 🌐</span>
+            </div>
+        </div>
+
+        <!-- Sosial Media -->
+        <div class="footer-section">
+            <h3>Dapatkan berita zhibstore di:</h3>
+            <div class="social-icons">
+                <a href="#"><img src="ssss/fb.jpg" alt="Facebook"></a>
+                <a href="#"><img src="ssss/yt.jpg" alt="youtube"></a>
+                <a href="#"><img src="ssss/ig.jpg" alt="Instagram"></a>
+                <a href="#"><img src="ssss/tiktok.jpg" alt="tiktok"></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>©Hak Cipta zhibb Payments</p>
+        <p>Pemasaran dan Kemitraan · Untuk Penerbit Game · Syarat & Ketentuan · Kebijakan Privasi · Bounty bug · Menjadi distributor</p>
+
+        <div class="logo">
+            <h2>zhibb.storee</h2>
+        </div>
+    </div>
+</footer>
+
+<footer>
+    &copy; 2025 zhibstore. All rights reserved.
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+.footer {
+    background: #e7ff5f;
+    padding: 30px 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.footer-section h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.footer-section p {
+    margin: 5px 0;
+}
+
+.help-btn {
+    display: inline-block;
+    background: #c6ef36;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.area-select {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #d0f34f;
+    padding: 10px 15px;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+.social-icons img {
+    width: 35px;
+    margin-right: 10px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    color: #555;
+}
+
+.logo h2 {
+    font-family: Arial Black, sans-serif;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}

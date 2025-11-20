@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Top Up Game Murah & Cepat</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎮 GameStore</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>GameStore</h1>
+            <p>Top Up Game Murah, Cepat & Terpercaya</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Cari game favorit kamu...">
+        </div>
+
+        <div class="games-grid" id="gamesGrid"></div>
+    </div>
+
+    <!-- Modal Top Up -->
+    <div class="modal" id="topupModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Top Up Game</h2>
+                <span class="close-btn" onclick="closeModal()">&times;</span>
+            </div>
+
+            <form id="topupForm">
+                <div class="form-group">
+                    <label for="userId">User ID / Nomor HP</label>
+                    <input type="text" id="userId" placeholder="Masukkan User ID atau Nomor HP" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="serverId">Server / Zone ID (Opsional)</label>
+                    <input type="text" id="serverId" placeholder="Masukkan Server/Zone ID">
+                </div>
+
+                <div class="form-group">
+                    <label>Pilih Paket</label>
+                    <div class="packages-grid" id="packagesGrid"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>Metode Pembayaran</label>
+                    <div class="payment-methods" id="paymentMethods">
+                        <div class="payment-method" data-method="gopay">GoPay</div>
+                        <div class="payment-method" data-method="ovo">OVO</div>
+                        <div class="payment-method" data-method="dana">DANA</div>
+                        <div class="payment-method" data-method="bank">Transfer Bank</div>
+                        <div class="payment-method" data-method="qris">QRIS</div>
+                    </div>
+                </div>
+
+                <div class="total-price">
+                    <h3>Total: Rp <span id="totalPrice">0</span></h3>
+                </div>
+
+                <button type="submit" class="submit-btn">Beli Sekarang</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>GameStore</h3>
+            <p>Platform top up game terpercaya di Indonesia</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+            <p class="copyright">&copy; 2024 GameStore. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
